@@ -28,4 +28,6 @@ This is a personal blog, not a company and not professional advice. I am not a f
 
 If you spot a mistake, or there is a topic you would like me to cover, please tell me at hello@aryankr.com. I would rather fix a page than leave it wrong.
 
+I also fix and rebuild small-business websites in Astro — fast, mobile-first sites that show up on Google. See [what we fix](/services) and [our work](/work), including The Euro Map, a directory of 1,034 businesses across Europe.
+
 [Contact me](/contact) if you have a question, a correction, or a topic suggestion.
