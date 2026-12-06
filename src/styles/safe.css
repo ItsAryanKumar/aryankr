@@ -1,3 +1,40 @@
+/* mobile overflow + dark-mode guards (Dec 2026)
+   Root causes found: no overflow guards anywhere (long words, wide tables
+   and images could push past 100vw on phones), and the theme has no dark
+   palette, so a phone forcing dark mode left near-black text on a dark
+   background. The site is light-only: Base.astro now declares
+   color-scheme: light, and these rules stop horizontal overflow. */
+html,
+body {
+  overflow-x: hidden;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+.content {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.content table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.content pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.content a {
+  overflow-wrap: break-word;
+}
+
 /* navbar toggler */
 input#nav-toggle:checked ~ label#show-button {
   @apply hidden;
