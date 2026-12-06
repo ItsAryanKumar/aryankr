@@ -13,10 +13,179 @@ const currentPosts = sortedPosts.slice(0, config.settings.pagination);
 ---
 
 <Base>
-  <section class="section">
+  <!-- Hero: what we do, Euro Map style — clear heading, one-line promise, search -->
+  <section class="section pb-10">
     <div class="container">
+      <h1 class="mb-4 text-balance">
+        Is your website slow, broken, or years out of date? We fix it.
+      </h1>
+      <p class="mb-6 max-w-2xl text-lg leading-8">
+        Aryan KR rebuilds small-business websites in Astro — fast, mobile-first,
+        and easy to find on Google. No bloated templates, no monthly page
+        builder fees. See the work below, then tell us what's wrong with yours.
+      </p>
+      <div class="mb-8 flex flex-wrap gap-3">
+        <a href="/services" class="btn btn-primary">See what we fix</a>
+        <a href="/work" class="btn btn-outline-primary">See our work</a>
+        <a
+          href="/search"
+          class="btn border-border hover:border-primary"
+          title="Search the guides"
+        >
+          Search the guides
+        </a>
+      </div>
+      <!-- Proof stats, like The Euro Map's "Showing 1034 of 1034" counts -->
+      <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+        <div class="rounded-lg border border-border bg-light p-4">
+          <p class="text-h3 font-bold text-dark">1,034</p>
+          <p class="text-sm">businesses listed in The Euro Map</p>
+        </div>
+        <div class="rounded-lg border border-border bg-light p-4">
+          <p class="text-h3 font-bold text-dark">1,237</p>
+          <p class="text-sm">pages built for The Euro Map</p>
+        </div>
+        <div class="rounded-lg border border-border bg-light p-4">
+          <p class="text-h3 font-bold text-dark">23</p>
+          <p class="text-sm">cities, 17 countries covered</p>
+        </div>
+        <div class="rounded-lg border border-border bg-light p-4">
+          <p class="text-h3 font-bold text-dark">100%</p>
+          <p class="text-sm">static Astro — no slow server, no database to hack</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services cards, Euro Map card style: bordered, rounded, title + short text -->
+  <section class="section bg-light py-14">
+    <div class="container">
+      <h2 class="mb-2">What we fix</h2>
+      <p class="mb-8 max-w-2xl">
+        Most small-business sites fail in the same few ways. We fix those
+        first, then rebuild properly.
+      </p>
+      <div class="row gy-5 gx-4">
+        <div class="col-12 sm:col-6 lg:col-4">
+          <a
+            href="/services"
+            class="block h-full rounded-lg border border-border bg-body p-6 transition hover:border-primary"
+          >
+            <h3 class="mb-2 text-lg font-semibold text-dark">
+              Broken or outdated website
+            </h3>
+            <p class="line-clamp-4">
+              Dead links, missing images, pages that show errors, design from
+              ten years ago. We audit what's actually broken, then fix or
+              rebuild it — and keep your Google listing and phone number working.
+            </p>
+          </a>
+        </div>
+        <div class="col-12 sm:col-6 lg:col-4">
+          <a
+            href="/services"
+            class="block h-full rounded-lg border border-border bg-body p-6 transition hover:border-primary"
+          >
+            <h3 class="mb-2 text-lg font-semibold text-dark">
+              Slow site that loses customers
+            </h3>
+            <p class="line-clamp-4">
+              Heavy WordPress themes, oversized images, and plugins nobody
+              updates. Astro ships almost no JavaScript by default, so pages
+              load fast on a phone — and fast pages rank better.
+            </p>
+          </a>
+        </div>
+        <div class="col-12 sm:col-6 lg:col-4">
+          <a
+            href="/services"
+            class="block h-full rounded-lg border border-border bg-body p-6 transition hover:border-primary"
+          >
+            <h3 class="mb-2 text-lg font-semibold text-dark">
+              Not found on Google / no mobile version
+            </h3>
+            <p class="line-clamp-4">
+              Text running off the screen on a phone, no clear address or
+              opening hours, no search listing. We rebuild mobile-first with
+              proper titles, local details, and a contact route that works.
+            </p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / work, Euro Map featured-card style -->
+  <section class="section py-14">
+    <div class="container">
+      <h2 class="mb-2">Our work</h2>
+      <p class="mb-8 max-w-2xl">
+        Real sites we built and run — not mockups.
+      </p>
+      <div class="row gy-5 gx-4">
+        <div class="col-12 sm:col-6">
+          <a
+            href="/work"
+            class="block h-full rounded-lg border border-border p-6 transition hover:border-primary"
+          >
+            <p class="mb-2 inline-block rounded bg-primary px-2 py-1 text-xs font-semibold text-white">
+              Featured
+            </p>
+            <h3 class="mb-2 text-lg font-semibold text-dark">
+              The Euro Map — 1,034 businesses, 23 cities
+            </h3>
+            <p class="line-clamp-4">
+              A directory of the best-rated restaurants, cafes, hotels, gyms
+              and shops across Europe, with Google ratings, addresses, phone
+              numbers, search, and city and country pages. Built in Astro,
+              1,237 pages, hosted free on Cloudflare Pages.
+            </p>
+          </a>
+        </div>
+        <div class="col-12 sm:col-6">
+          <a
+            href="/work"
+            class="block h-full rounded-lg border border-border p-6 transition hover:border-primary"
+          >
+            <p class="mb-2 inline-block rounded bg-primary px-2 py-1 text-xs font-semibold text-white">
+              Featured
+            </p>
+            <h3 class="mb-2 text-lg font-semibold text-dark">
+              Class 12 — JEE, NEET &amp; board exam guides
+            </h3>
+            <p class="line-clamp-4">
+              A fast Astro study site for Indian exams — clean guides, search,
+              and the About, Contact, Privacy, Terms and Disclaimer pages a
+              real site needs before it can earn from ads.
+            </p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest guides: the daily blog, kept intact -->
+  <section class="section pt-0">
+    <div class="container">
+      <h2 class="mb-8">Latest guides</h2>
       <Posts posts={currentPosts} className="mb-16" />
       <Pagination currentPage={1} totalPages={totalPages} />
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="section bg-dark py-14">
+    <div class="container text-center">
+      <h2 class="mb-4 text-white">Tell us what's wrong with your website</h2>
+      <p class="mx-auto mb-6 max-w-xl text-white/75">
+        Send your website address and one line about the problem — broken,
+        slow, outdated, or invisible on Google. We reply by email with what
+        we'd fix and what it would cost. No obligation.
+      </p>
+      <a href="/contact" class="btn btn-primary">Get a free website check</a>
+      <p class="mt-4 text-sm text-white/75">
+        Or email directly: hello@aryankr.com
+      </p>
     </div>
   </section>
 </Base>
