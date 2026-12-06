@@ -35,7 +35,7 @@ const { title, meta_title, description, image, noindex, canonical } =
     <!-- favicon -->
     <link rel="shortcut icon" href={config.site.favicon} />
     <!-- theme meta -->
-    <meta name="theme-name" content="bookworm-light-astro" />
+    <meta name="theme-name" content="aryankr" />
     <meta name="msapplication-TileColor" content="#000000" />
     <meta
       name="theme-color"
@@ -45,8 +45,12 @@ const { title, meta_title, description, image, noindex, canonical } =
     <meta
       name="theme-color"
       media="(prefers-color-scheme: dark)"
-      content="#000"
+      content="#fff"
     />
+    <!-- This site is intentionally light-only (BookWorm 4.0.3 has no dark
+         theme): telling browsers so stops phones force-darkening the page,
+         which was rendering near-black text on a dark background. -->
+    <meta name="color-scheme" content="light" />
     <meta name="generator" content={Astro.generator} />
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 
