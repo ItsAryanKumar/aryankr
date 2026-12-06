@@ -13,6 +13,20 @@
         "text-dark": "#152035",
         "text-light": "#a1a5ae"
       }
+    },
+    "darkmode": {
+      "theme_color": {
+        "primary": "#01AD9F",
+        "body": "#152035",
+        "border": "#2A3648",
+        "light": "#1E2A3D",
+        "dark": "#FFFFFF"
+      },
+      "text_color": {
+        "text": "#C6CAD2",
+        "text-dark": "#FFFFFF",
+        "text-light": "#a1a5ae"
+      }
     }
   },
   "fonts": {
