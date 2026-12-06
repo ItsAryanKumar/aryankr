@@ -3,7 +3,7 @@ title: "How to Use NotebookLM for Studying in India"
 meta_title: "How to Use NotebookLM (Gemini Notebook) for Studying"
 description: "I tested Google's NotebookLM — now Gemini Notebook — on my own study notes in India for a week. The free setup, 5 prompts that worked, and the limits."
 date: 2026-12-06T05:00:00Z
-image: ""
+image: "/images/posts/notebooklm-studying.jpg"
 categories: ["ai-tools", "study-guides"]
 authors: ["aryan-kumar"]
 tags: ["notebooklm", "gemini-notebook", "study-tips", "ai-tools", "free-tools"]
@@ -13,6 +13,8 @@ draft: false
 I opened NotebookLM one Sunday evening, stuck on a chapter I had avoided all week. My notes were a mess — half typed, half photographed from a notebook. I wanted something to quiz me on it without re-reading the whole thing.
 
 That is what it does. NotebookLM is Google's free tool that reads your material and answers only from it. Google renamed it Gemini Notebook on 16 July 2026 — same tool, new name.
+
+*Cover photo: a student writing notes beside a laptop — photo by Katerina Holmes on Pexels, free to use.*
 
 ## What NotebookLM (Gemini Notebook) actually is
 
@@ -119,7 +121,7 @@ After a week, the honest summary: it did not make studying effortless, but it ma
 ## Frequently asked questions
 
 **Is NotebookLM free for students in India?**
-Yes. Free with any Google account, nothing to install. 100 notebooks, 50 sources each, usage refills every five hours.
+Yes. It is free with any Google account, and there is nothing to install — you just open it in a browser. On the free plan you get 100 notebooks with up to 50 sources in each, and your usage allowance refills every five hours. The expensive outputs, like audio overviews, use far more of that allowance than a simple question or quiz.
 
 **Is NotebookLM now called Gemini Notebook?**
 Yes. Google renamed NotebookLM to Gemini Notebook on 16 July 2026. Same product, and notebooklm.google.com still works. Most people still search "NotebookLM".
@@ -131,10 +133,10 @@ Up to 50 per notebook on the free plan, each up to 500,000 words or 200 MB. A PD
 Yes. In the Studio panel, choose Flashcards or Quizzes and it builds them from your sources only. No spaced-repetition scheduling like Anki, though — see [Anki for beginners](/blog/how-to-use-anki-flashcards-for-beginners/).
 
 **Is NotebookLM better than ChatGPT for studying — or should I use both?**
-Neither wins at everything. NotebookLM wins when the answer must come from your own notes, with checkable citations. ChatGPT wins for general explanations.
+Neither wins at everything, so I use both. NotebookLM wins when the answer must come from your own notes, with citations you can click and check. ChatGPT wins for general explanations, brainstorming and quick answers about something new. My rule is simple: if the answer should come from my material, NotebookLM; if it can come from anywhere, ChatGPT.
 
 **Can I use NotebookLM on my phone, and does it work in Hindi or Hinglish?**
-Yes to both. It works in the mobile browser and the Gemini app, and you can ask in Hindi or Hinglish.
+Yes to both. It works in a mobile browser and through the Gemini app, so you can revise on your phone without a laptop. You can also ask questions in Hindi or Hinglish, and upload notes written in Hindi — ask in the language you think in, and the answers come back in that language.
 
 **Is my data private in NotebookLM — and what should I never upload?**
 Do not upload anything you would not want stored on Google's servers: ID documents, mark sheets, or other people's personal details. Stick to your own notes.
