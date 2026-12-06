@@ -1,7 +1,7 @@
 ---
 title: "About Aryan KR"
 meta_title: "About Aryan KR"
-image: ""
+image: "/images/about-aryan.jpg"
 draft: false
 
 what_i_do:
